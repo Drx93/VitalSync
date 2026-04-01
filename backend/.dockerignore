@@ -1,0 +1,19 @@
+# Conflits OS & force install propre
+node_modules
+
+# Évite de polluer l'image avec des logs locaux
+npm-debug.log*
+
+# Sécurité & performances : pas d'historique
+.git
+.gitignore
+
+# Ne pas avoir accès aux variables d'environnements
+.env
+
+# Inutile pour l'exécution en prod
+README.md
+
+# Fichiers de configuration de build locaux
+Dockerfile
+.dockerignore
