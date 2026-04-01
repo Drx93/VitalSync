@@ -2,7 +2,7 @@ const express = require("express");
 const app = express();
 
 app.get("/health", (req, res) => {
-    res.json({ status: "ok", timestamp: new Date(), version: "1.0.0" });
+    res.json({ status: "healthy", uptime: process.uptime(), timestamp: new Date(), version: "1.0.0" });
 });
 
 app.get("/api/patients", (req, res) => {
